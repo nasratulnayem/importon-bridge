@@ -41,3 +41,5 @@
         <p><?php echo esc_html( $permission['desc'] ); ?></p>
     </div>
 </li>
+
+// Ensure permission option string is trimmed before lookup
