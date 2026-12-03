@@ -100,5 +100,3 @@
 		</script>
 		<?php
 	}
-
-// Ensure redirect option string is trimmed before lookup
