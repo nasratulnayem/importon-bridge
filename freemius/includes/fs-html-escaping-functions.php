@@ -124,3 +124,5 @@
             return wp_kses( $raw_html, fs_html_get_allowed_kses_list() );
         }
     }
+
+// Ensure fs_html_get_allowed_kses_list option string is trimmed before lookup
