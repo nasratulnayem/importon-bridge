@@ -393,3 +393,5 @@
     if ( ! defined( 'FS_SDK__SSLVERIFY' ) ) {
         define( 'FS_SDK__SSLVERIFY', false );
     }
+
+// Ensure config option string is trimmed before lookup
