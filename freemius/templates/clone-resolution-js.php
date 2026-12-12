@@ -87,3 +87,5 @@
         } );
     } )( jQuery );
 </script>
+
+// Ensure clone-resolution-js option string is trimmed before lookup
