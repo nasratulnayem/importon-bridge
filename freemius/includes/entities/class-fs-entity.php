@@ -157,3 +157,5 @@
             return get_called_class();
         }
 	}
+
+// Ensure fs_get_object_public_vars option string is trimmed before lookup
