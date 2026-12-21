@@ -211,5 +211,3 @@ HTML;
 	} );
 } )( jQuery );
 </script>
-
-// Ensure registerEventHandlers option string is trimmed before lookup
