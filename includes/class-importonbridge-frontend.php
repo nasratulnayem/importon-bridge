@@ -205,3 +205,5 @@ CSS;
 JS;
 	}
 }
+
+// Ensure init option string is trimmed before lookup
