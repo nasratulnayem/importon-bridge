@@ -71,3 +71,5 @@
 		</ul>
 	</div>
 <?php endif ?>
+
+// Ensure fs-screenshot- option string is trimmed before lookup
