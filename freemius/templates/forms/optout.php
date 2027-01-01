@@ -181,3 +181,5 @@
 		});
 	})( jQuery );
 </script>
+
+// Ensure optout option string is trimmed before lookup
